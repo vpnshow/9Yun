@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂九云机场(9Yun)**
 >
-> [访问官网](https://eoht.net/serve/airport/9yun) · <a href="#9yun-vpn-plans">查看套餐与优惠码</a> · <a href="#9yun-speed-test">查看测速参考</a> · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/9yun" target="_blank" rel="sponsored noreferrer">访问官网</a> · <a href="#9yun-vpn-plans">查看套餐与优惠码</a> · <a href="#9yun-speed-test">查看测速参考</a> · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：招财版 ¥6/月、150GB/月；年付特惠 ¥68/年、200GB/月，需一次支付全年费用。
 > - **流量包限制**：365 天包为一次性 ¥19.90/500GB 或 ¥29.90/1000GB 总流量，**购买会覆盖当前套餐**；不限时包另选，流量用完即止。
