@@ -10,6 +10,7 @@
 > <a href="https://eoht.net/serve/airport/9yun" target="_blank" rel="sponsored noreferrer">访问官网</a> · <a href="#9yun-vpn-plans">查看套餐与优惠码</a> · <a href="#9yun-speed-test">查看测速参考</a> · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：招财版 ¥6/月、150GB/月；年付特惠 ¥68/年、200GB/月，需一次支付全年费用。
+> - **独享家宽**：美国（US），¥128/30 天。
 > - **流量包限制**：365 天包为一次性 ¥19.90/500GB 或 ¥29.90/1000GB 总流量，**购买会覆盖当前套餐**；不限时包另选，流量用完即止。
 > - **使用与优惠**：海外中转、VLESS 协议，通用订阅可导入兼容客户端；适用套餐可用 `eoht` 享 8 折。
 >
@@ -60,6 +61,12 @@
 | **季付 200GB 特惠** | **200GB** | — | ¥18 | ¥36 | ¥72 | 3 台 | [立即购买](https://eoht.net/serve/airport/9yun) |
 | **年付 200GB 特惠** | **200GB** | — | — | — | ¥68 | 3 台 | [立即购买](https://eoht.net/serve/airport/9yun) |
 | **年付 400GB 特惠** | **400GB** | — | — | — | ¥88 | 3 台 | [立即购买](https://eoht.net/serve/airport/9yun) |
+
+**独享家宽**
+
+| 地区 | 价格 | 服务周期 | 套餐购买 |
+|:---:|:---:|:---:|:---:|
+| **美国（US）** | **¥128** | 30 天 | [立即购买](https://eoht.net/serve/airport/9yun) |
 
 **365 天一次性流量包**
 
