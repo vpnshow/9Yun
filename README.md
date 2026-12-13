@@ -1,6 +1,6 @@
 <a id="9yun-vpn-review"></a>
 
-# 九云机场（9Yun）VPN评测：官网入口、年付特惠与按量包
+# 九云机场（9Yun）VPN评测：月付6元起、优惠码与独享家宽
 
 ![九云机场(9Yun)](https://i.eoht.net/airport/9yun_logo.webp "九云机场(9Yun)")
 
@@ -10,9 +10,10 @@
 > <a href="https://eoht.net/serve/airport/9yun" target="_blank" rel="sponsored noreferrer">访问官网</a> · <a href="#9yun-vpn-plans">查看套餐与优惠码</a> · <a href="#9yun-speed-test">查看测速参考</a> · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：招财版 ¥6/月、150GB/月；年付特惠 ¥68/年、200GB/月，需一次支付全年费用。
+> - **专属 8 折码**：`eoht`，适用年付套餐可叠加。
 > - **独享家宽**：美国（US），¥88/30 天。
 > - **流量包限制**：365 天包为一次性 ¥19.90/500GB 或 ¥29.90/1000GB 总流量，**购买会覆盖当前套餐**；不限时包另选，流量用完即止。
-> - **使用与优惠**：海外中转、VLESS 协议，通用订阅可导入兼容客户端；适用套餐可用 `eoht` 享 8 折。
+> - **线路与订阅**：海外中转，支持 VLESS 通用订阅。
 >
 
 九云机场(9Yun) 采用**海外中转线路与 VLESS 协议**，面向日常上网、流媒体观影和 AI 工具使用。月付从 **¥6、150GB/月**起，年付特惠从 **¥68/年、200GB/月**起，另有季付特惠、365 天流量包和不限时流量包，可按使用频率、流量额度与有效期比较。
